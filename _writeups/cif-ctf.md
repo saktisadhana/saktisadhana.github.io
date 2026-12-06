@@ -1,16 +1,14 @@
 ---
-title: Schematics 2025 CTF
-date: 2026-01-15
-description: What the writeup covers.
-event: SCH25 CTF Competition     # shown as a chip
-team: XxSaktihengkerwibuTzyxX
-pdf: /assets/uploads/writeup.pdf  # optional download button
+title: Capture ITS Flag WriteUp
+date: 2026-12-06
+description: Only managed to solve one web challenge.
+event: Capture ITS Flag
+team: Scientist reveal the bruh
+pdf:
 tags:
   - web
-  - cryptography
 playlists:
-  - Daily CTF
-featured: false
+featured: true
 og_image: /assets/uploads/cover.png
 published: true
 ---
