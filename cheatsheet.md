@@ -471,7 +471,7 @@ left untouched.
 [[daily-ctf|playlists]]
 ```
 
-[[daily-ctf|playlists]]
+[[weekly-ctf|playlists]]
 
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: Preparing for Jarkom | Module 1
+title: Preparing for KJK | Module 1
 date: 2026-06-28
 published: false
-description: smts 2 gagal total 😹
+description: kjk
 tags:
   - ctf
   - binary
@@ -13,6 +13,7 @@ playlists:
 ---
 ## Preamble
 
-This 
+Meow
+
 ## Module 1
 

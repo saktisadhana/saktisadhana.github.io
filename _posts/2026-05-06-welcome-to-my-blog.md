@@ -1,13 +1,13 @@
 ---
 title: Welcome to My Blog
 date: 2026-05-06
-published: true
+published: false
 description: A fresh start
 tags:
   - personal
   - meta
 playlists:
-  - "Building This Blog"
+  - Building This Blog
 ---
 
 I've been meaning to start writing for a while. Not because I think I have groundbreaking things to say, but because writing helps me think.
